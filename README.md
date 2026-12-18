@@ -196,3 +196,9 @@ Each script reads from the outputs of the previous steps (`cleaned_data.csv` or 
 - **`df_final.parquet`** — final feature-engineered dataset
 - **`HR_Attrition_Report.html`** — self-contained HTML report with all embedded charts
 - **20+ `.png` chart files** — individual visualisation outputs for each analysis step
+  ## Author
+
+**Name:** Ruthuja R  
+**Project:** HR Employee Attrition Analysis — *Why do Employees Quit?*  
+**College:** St Aloysius (Deemed to be University) — AIMIT, Mangalore
+
